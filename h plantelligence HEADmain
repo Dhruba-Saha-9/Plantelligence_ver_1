@@ -1,0 +1,7 @@
+[33m89b1a48[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Merge remote-tracking branch 'plantelligence/main'
+[33mf5d5af1[m chore: remove stray file and commit current changes
+[33mbe396d8[m[33m ([m[1;31mplantelligence/main[m[33m, [m[1;31mplantelligence/HEAD[m[33m)[m Initial commit
+[33m4e281a5[m Your commit message here
+[33m3515fe8[m Add sub-pages for app features
+[33m3edbe11[m Add Plantelligence UI components
+[33mdcb46f4[m Use tech stack vite_react_shadcn_ts
